@@ -142,18 +142,6 @@ abstract class AppLocalizations {
   /// **'Araç ekle'**
   String get addVehicle;
 
-  /// No description provided for @scanReceipt.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fiş tara'**
-  String get scanReceipt;
-
-  /// No description provided for @receiptPrivacy.
-  ///
-  /// In tr, this message translates to:
-  /// **'Garaj fiş fotoğrafını sunucusuna yüklemez.'**
-  String get receiptPrivacy;
-
   /// No description provided for @offline.
   ///
   /// In tr, this message translates to:
@@ -208,12 +196,6 @@ abstract class AppLocalizations {
   /// **'Bilgi yok'**
   String get uiBilgiYok;
 
-  /// No description provided for @uiText.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0} {p1} {p2}'**
-  String uiText(String p0, String p1, String p2);
-
   /// No description provided for @uiToplamHarcama.
   ///
   /// In tr, this message translates to:
@@ -249,12 +231,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Aracınla ilgili her şey bir yerde.'**
   String get uiAracinlaIlgiliHerSeyBirYerde;
-
-  /// No description provided for @uiFotograftanYakitBilgileriniOku.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fotoğraftan yakıt bilgilerini oku'**
-  String get uiFotograftanYakitBilgileriniOku;
 
   /// No description provided for @uiYakitEkle.
   ///
@@ -310,84 +286,6 @@ abstract class AppLocalizations {
   /// **'Yakıt türü'**
   String get uiYakitTuru;
 
-  /// No description provided for @uiBirimFiyat.
-  ///
-  /// In tr, this message translates to:
-  /// **'Birim fiyat'**
-  String get uiBirimFiyat;
-
-  /// No description provided for @uiIstasyon.
-  ///
-  /// In tr, this message translates to:
-  /// **'İstasyon'**
-  String get uiIstasyon;
-
-  /// No description provided for @uiYakitFisiniTara.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yakıt fişini tara'**
-  String get uiYakitFisiniTara;
-
-  /// No description provided for @uiBirFotografTumDetaylar.
-  ///
-  /// In tr, this message translates to:
-  /// **'BİR FOTOĞRAF. TÜM DETAYLAR.'**
-  String get uiBirFotografTumDetaylar;
-
-  /// No description provided for @uiFisiniKaydaDonustur.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişini kayda dönüştür.'**
-  String get uiFisiniKaydaDonustur;
-
-  /// No description provided for @uiFisiDuzBirZemineKoyTarih.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişi düz bir zemine koy. Tarih, litre ve tutarın kadrajda olduğundan emin ol.'**
-  String get uiFisiDuzBirZemineKoyTarih;
-
-  /// No description provided for @uiFisTelefondaOkunuyor.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fiş telefonda okunuyor…'**
-  String get uiFisTelefondaOkunuyor;
-
-  /// No description provided for @uiYakitFisiniCerceveyeAl.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yakıt fişini çerçeveye al'**
-  String get uiYakitFisiniCerceveyeAl;
-
-  /// No description provided for @uiKameraKirpKontrolEtKaydet.
-  ///
-  /// In tr, this message translates to:
-  /// **'Kamera → kırp → kontrol et → kaydet'**
-  String get uiKameraKirpKontrolEtKaydet;
-
-  /// No description provided for @uiFotografCek.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fotoğraf çek'**
-  String get uiFotografCek;
-
-  /// No description provided for @uiGaleridenSec.
-  ///
-  /// In tr, this message translates to:
-  /// **'Galeriden seç'**
-  String get uiGaleridenSec;
-
-  /// No description provided for @uiFissizElleYakitEkle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişsiz, elle yakıt ekle'**
-  String get uiFissizElleYakitEkle;
-
-  /// No description provided for @uiGarajFisFotografiniSunucusunaYuklemezOkuma.
-  ///
-  /// In tr, this message translates to:
-  /// **'Garaj fiş fotoğrafını sunucusuna yüklemez. Okuma tamamen telefonda yapılır.'**
-  String get uiGarajFisFotografiniSunucusunaYuklemezOkuma;
-
   /// No description provided for @uiText2.
   ///
   /// In tr, this message translates to:
@@ -424,24 +322,6 @@ abstract class AppLocalizations {
   /// **'Garajına hoş geldin.'**
   String get uiGarajinaHosGeldin;
 
-  /// No description provided for @uiGaraj.
-  ///
-  /// In tr, this message translates to:
-  /// **'GARAJ'**
-  String get uiGaraj;
-
-  /// No description provided for @uiHerSeyYolundaMi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Her şey yolunda mı?'**
-  String get uiHerSeyYolundaMi;
-
-  /// No description provided for @uiYolaHazirOl.
-  ///
-  /// In tr, this message translates to:
-  /// **'YOLA HAZIR OL'**
-  String get uiYolaHazirOl;
-
   /// No description provided for @uiTumUyarilar.
   ///
   /// In tr, this message translates to:
@@ -466,24 +346,6 @@ abstract class AppLocalizations {
   /// **'{p0} gün'**
   String uiGun(String p0);
 
-  /// No description provided for @uiBakimPlani.
-  ///
-  /// In tr, this message translates to:
-  /// **'BAKIM PLANI'**
-  String get uiBakimPlani;
-
-  /// No description provided for @uiBakimZamaniGecti.
-  ///
-  /// In tr, this message translates to:
-  /// **'BAKIM ZAMANI GEÇTİ'**
-  String get uiBakimZamaniGecti;
-
-  /// No description provided for @uiSonrakiBakima.
-  ///
-  /// In tr, this message translates to:
-  /// **'SONRAKİ BAKIMA'**
-  String get uiSonrakiBakima;
-
   /// No description provided for @uiSonBakiminiEkleyerekTakibeBasla.
   ///
   /// In tr, this message translates to:
@@ -496,53 +358,11 @@ abstract class AppLocalizations {
   /// **'Son bakımı ekle'**
   String get uiSonBakimiEkle;
 
-  /// No description provided for @uiBakimDurumu.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bakım durumu: {p0}'**
-  String uiBakimDurumu(String p0);
-
-  /// No description provided for @uiGuncelKm.
-  ///
-  /// In tr, this message translates to:
-  /// **'GÜNCEL KM'**
-  String get uiGuncelKm;
-
   /// No description provided for @uiBeyan.
   ///
   /// In tr, this message translates to:
   /// **'{p0} · beyan'**
   String uiBeyan(String p0);
-
-  /// No description provided for @uiSonBakim.
-  ///
-  /// In tr, this message translates to:
-  /// **'SON BAKIM'**
-  String get uiSonBakim;
-
-  /// No description provided for @uiKilometreBilinmiyor.
-  ///
-  /// In tr, this message translates to:
-  /// **'Kilometre bilinmiyor'**
-  String get uiKilometreBilinmiyor;
-
-  /// No description provided for @uiSonrakiBakim.
-  ///
-  /// In tr, this message translates to:
-  /// **'SONRAKİ BAKIM'**
-  String get uiSonrakiBakim;
-
-  /// No description provided for @uiTakvimTakibi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Takvim takibi'**
-  String get uiTakvimTakibi;
-
-  /// No description provided for @uiUyarilarVeEksikler.
-  ///
-  /// In tr, this message translates to:
-  /// **'Uyarılar ve eksikler'**
-  String get uiUyarilarVeEksikler;
 
   /// No description provided for @uiTumu.
   ///
@@ -550,23 +370,11 @@ abstract class AppLocalizations {
   /// **'Tümü'**
   String get uiTumu;
 
-  /// No description provided for @uiSuAnAcikBirUyarinYok.
-  ///
-  /// In tr, this message translates to:
-  /// **'Şu an açık bir uyarın yok.'**
-  String get uiSuAnAcikBirUyarinYok;
-
   /// No description provided for @uiSonYakitDuraklarin.
   ///
   /// In tr, this message translates to:
   /// **'Son yakıt durakların'**
   String get uiSonYakitDuraklarin;
-
-  /// No description provided for @uiHaritayiAc.
-  ///
-  /// In tr, this message translates to:
-  /// **'Haritayı aç'**
-  String get uiHaritayiAc;
 
   /// No description provided for @uiIlkDuraginiKaydet.
   ///
@@ -579,12 +387,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Yakıt aldığın son 5 farklı istasyon burada görünecek.'**
   String get uiYakitAldiginSon5FarkliIstasyon;
-
-  /// No description provided for @uiFislerinBuTelefondaKayitlarinGuvende.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişlerin bu telefonda. Kayıtların güvende.'**
-  String get uiFislerinBuTelefondaKayitlarinGuvende;
 
   /// No description provided for @uiNormal.
   ///
@@ -604,18 +406,6 @@ abstract class AppLocalizations {
   /// **'Gecikti'**
   String get uiGecikti;
 
-  /// No description provided for @uiHerBakiminBirKaydi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Her bakımın bir kaydı.'**
-  String get uiHerBakiminBirKaydi;
-
-  /// No description provided for @uiBakimGecmisi.
-  ///
-  /// In tr, this message translates to:
-  /// **'BAKIM GEÇMİŞİ'**
-  String get uiBakimGecmisi;
-
   /// No description provided for @uiBakimGecmisinBuradaBasliyor.
   ///
   /// In tr, this message translates to:
@@ -633,18 +423,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Düzenlemek için bir bakım kaydına dokun.'**
   String get uiDuzenlemekIcinBirBakimKaydinaDokun;
-
-  /// No description provided for @uiYolunSanaMaliyeti.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yolun sana maliyeti.'**
-  String get uiYolunSanaMaliyeti;
-
-  /// No description provided for @uiMasraflar.
-  ///
-  /// In tr, this message translates to:
-  /// **'MASRAFLAR'**
-  String get uiMasraflar;
 
   /// No description provided for @uiHafta.
   ///
@@ -778,18 +556,6 @@ abstract class AppLocalizations {
   /// **'Dönem veya filtreyi değiştirerek tekrar bakabilirsin.'**
   String get uiDonemVeyaFiltreyiDegistirerekTekrarBakabilirsin;
 
-  /// No description provided for @uiSanaAitBirGaraj.
-  ///
-  /// In tr, this message translates to:
-  /// **'Sana ait bir garaj.'**
-  String get uiSanaAitBirGaraj;
-
-  /// No description provided for @uiAracim.
-  ///
-  /// In tr, this message translates to:
-  /// **'ARACIM'**
-  String get uiAracim;
-
   /// No description provided for @uiAyarlar.
   ///
   /// In tr, this message translates to:
@@ -832,12 +598,6 @@ abstract class AppLocalizations {
   /// **'Motor durumu'**
   String get uiMotorDurumu;
 
-  /// No description provided for @uiMotorDurumunuGuncelle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Motor durumunu güncelle'**
-  String get uiMotorDurumunuGuncelle;
-
   /// No description provided for @uiKontrolGerekli.
   ///
   /// In tr, this message translates to:
@@ -855,12 +615,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Yakıt seviyesi'**
   String get uiYakitSeviyesi;
-
-  /// No description provided for @uiYakitSeviyesiniGuncelle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yakıt seviyesini güncelle'**
-  String get uiYakitSeviyesiniGuncelle;
 
   /// No description provided for @uiGostergePanelindekiAnaYakitBeyan.
   ///
@@ -897,60 +651,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Kilometre kayıtları ve düzeltme'**
   String get uiKilometreKayitlariVeDuzeltme;
-
-  /// No description provided for @uiEkspertizRaporlari.
-  ///
-  /// In tr, this message translates to:
-  /// **'Ekspertiz raporları'**
-  String get uiEkspertizRaporlari;
-
-  /// No description provided for @uiYukle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yükle'**
-  String get uiYukle;
-
-  /// No description provided for @uiRaporunuGuvenleSakla.
-  ///
-  /// In tr, this message translates to:
-  /// **'Raporunu güvenle sakla.'**
-  String get uiRaporunuGuvenleSakla;
-
-  /// No description provided for @uiGuncelEkspertizRaporunuPdfVeyaFotograf.
-  ///
-  /// In tr, this message translates to:
-  /// **'Güncel ekspertiz raporunu PDF veya fotoğraf olarak ekle.'**
-  String get uiGuncelEkspertizRaporunuPdfVeyaFotograf;
-
-  /// No description provided for @uiRaporYukle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Rapor yükle'**
-  String get uiRaporYukle;
-
-  /// No description provided for @uiEkspertizRaporu.
-  ///
-  /// In tr, this message translates to:
-  /// **'Ekspertiz raporu'**
-  String get uiEkspertizRaporu;
-
-  /// No description provided for @uiText7.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0}{p1}'**
-  String uiText7(String p0, String p1);
-
-  /// No description provided for @uiRaporuSil.
-  ///
-  /// In tr, this message translates to:
-  /// **'Raporu sil'**
-  String get uiRaporuSil;
-
-  /// No description provided for @uiRaporSilinsinMi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Rapor silinsin mi?'**
-  String get uiRaporSilinsinMi;
 
   /// No description provided for @uiBaskaBirAracEkle.
   ///
@@ -1035,36 +735,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'{p0} · {p1} / L'**
   String uiL3(String p0, String p1);
-
-  /// No description provided for @uiIstasyonlarinaKonumEkle.
-  ///
-  /// In tr, this message translates to:
-  /// **'İstasyonlarına konum ekle'**
-  String get uiIstasyonlarinaKonumEkle;
-
-  /// No description provided for @uiIstasyonunKonumuKayitli.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0} istasyonun konumu kayıtlı'**
-  String uiIstasyonunKonumuKayitli(String p0);
-
-  /// No description provided for @uiYolTarifiIcinAsagidanBirIstasyon.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yol tarifi için aşağıdan bir istasyon seç.'**
-  String get uiYolTarifiIcinAsagidanBirIstasyon;
-
-  /// No description provided for @uiBuIstasyondaKonumYokYakitKaydini.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bu istasyonda konum yok. Yakıt kaydını düzenleyerek ekleyebilirsin.'**
-  String get uiBuIstasyondaKonumYokYakitKaydini;
-
-  /// No description provided for @uiHaritaUygulamasiAcilamadi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Harita uygulaması açılamadı.'**
-  String get uiHaritaUygulamasiAcilamadi;
 
   /// No description provided for @uiKilometreKayitlari.
   ///
@@ -1156,12 +826,6 @@ abstract class AppLocalizations {
   /// **'Bağlantı kurulduğunda otomatik gönderilir.'**
   String get uiBaglantiKuruldugundaOtomatikGonderilir;
 
-  /// No description provided for @uiTercihler.
-  ///
-  /// In tr, this message translates to:
-  /// **'Tercihler'**
-  String get uiTercihler;
-
   /// No description provided for @uiDil.
   ///
   /// In tr, this message translates to:
@@ -1197,24 +861,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'{p0} km / {p1} gün'**
   String uiKmGun(String p0, String p1);
-
-  /// No description provided for @uiYerelFisArsivi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yerel fiş arşivi'**
-  String get uiYerelFisArsivi;
-
-  /// No description provided for @uiFislerinYalnizcaBuTelefonda.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişlerin yalnızca bu telefonda.'**
-  String get uiFislerinYalnizcaBuTelefonda;
-
-  /// No description provided for @uiTelefonDegisirseVeyaUygulamaSilinirseFis.
-  ///
-  /// In tr, this message translates to:
-  /// **'Telefon değişirse veya uygulama silinirse fiş fotoğrafları geri gelmez. Onaylanmış yakıt ve masraf kayıtların buluttan geri gelir.'**
-  String get uiTelefonDegisirseVeyaUygulamaSilinirseFis;
 
   /// No description provided for @uiCikisYapilsinMi.
   ///
@@ -1293,78 +939,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Geçerli eşikler girin.'**
   String get uiGecerliEsiklerGirin;
-
-  /// No description provided for @uiEkspertizRaporuEkle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Ekspertiz raporu ekle'**
-  String get uiEkspertizRaporuEkle;
-
-  /// No description provided for @uiPdfJpegVeyaPngEnFazla.
-  ///
-  /// In tr, this message translates to:
-  /// **'PDF, JPEG veya PNG · en fazla 20 MB'**
-  String get uiPdfJpegVeyaPngEnFazla;
-
-  /// No description provided for @uiEkspertizFirmasiIstegeBagli.
-  ///
-  /// In tr, this message translates to:
-  /// **'Ekspertiz firması (isteğe bağlı)'**
-  String get uiEkspertizFirmasiIstegeBagli;
-
-  /// No description provided for @uiRaporKilometresiIstegeBagli.
-  ///
-  /// In tr, this message translates to:
-  /// **'Rapor kilometresi (isteğe bağlı)'**
-  String get uiRaporKilometresiIstegeBagli;
-
-  /// No description provided for @uiDosyayiSec.
-  ///
-  /// In tr, this message translates to:
-  /// **'Dosyayı seç'**
-  String get uiDosyayiSec;
-
-  /// No description provided for @uiArsivBilgisiYukleniyor.
-  ///
-  /// In tr, this message translates to:
-  /// **'Arşiv bilgisi yükleniyor…'**
-  String get uiArsivBilgisiYukleniyor;
-
-  /// No description provided for @uiFisFotografi.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0} fiş fotoğrafı'**
-  String uiFisFotografi(String p0);
-
-  /// No description provided for @uiKb.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0} KB'**
-  String uiKb(String p0);
-
-  /// No description provided for @uiMb.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0} MB'**
-  String uiMb(String p0);
-
-  /// No description provided for @uiYerelFisFotograflariniTemizle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yerel fiş fotoğraflarını temizle'**
-  String get uiYerelFisFotograflariniTemizle;
-
-  /// No description provided for @uiFisFotograflariSilinsinMi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fiş fotoğrafları silinsin mi?'**
-  String get uiFisFotograflariSilinsinMi;
-
-  /// No description provided for @uiBuTelefondakiFisGoruntuleriVeOkuma.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bu telefondaki fiş görüntüleri ve okuma dökümleri silinir. Yakıt ve masraf kayıtların korunur.'**
-  String get uiBuTelefondakiFisGoruntuleriVeOkuma;
 
   /// No description provided for @uiBuKayitBaskaBirCihazdaDegismis.
   ///
@@ -1558,12 +1132,6 @@ abstract class AppLocalizations {
   /// **'Geçerli bir sayı girin'**
   String get uiGecerliBirSayiGirin;
 
-  /// No description provided for @uiText8.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0}: {p1}'**
-  String uiText8(String p0, String p1);
-
   /// No description provided for @uiGarajinaAracEkle.
   ///
   /// In tr, this message translates to:
@@ -1575,18 +1143,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Araç bilgileri'**
   String get uiAracBilgileri;
-
-  /// No description provided for @uiHerYolculugunBirBaslangiciVar.
-  ///
-  /// In tr, this message translates to:
-  /// **'HER YOLCULUĞUN BİR BAŞLANGICI VAR'**
-  String get uiHerYolculugunBirBaslangiciVar;
-
-  /// No description provided for @uiAraciniTaniyalim.
-  ///
-  /// In tr, this message translates to:
-  /// **'Aracını tanıyalım.'**
-  String get uiAraciniTaniyalim;
 
   /// No description provided for @uiBilgilerinDahaSonraHerZamanDuzenlenebilir.
   ///
@@ -1708,12 +1264,6 @@ abstract class AppLocalizations {
   /// **'Yakıt kaydını düzenle'**
   String get uiYakitKaydiniDuzenle;
 
-  /// No description provided for @uiFistenOkunanAlanlariKontrolEdipOnaylayin.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişten okunan alanları kontrol edip onaylayın.'**
-  String get uiFistenOkunanAlanlariKontrolEdipOnaylayin;
-
   /// No description provided for @uiTutarVeLitreSifirdanBuyukOlmali.
   ///
   /// In tr, this message translates to:
@@ -1749,30 +1299,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Yine de kaydet'**
   String get uiYineDeKaydet;
-
-  /// No description provided for @uiIstasyonIcinGecerliBirKonumNoktasi.
-  ///
-  /// In tr, this message translates to:
-  /// **'İstasyon için geçerli bir konum noktası seçin.'**
-  String get uiIstasyonIcinGecerliBirKonumNoktasi;
-
-  /// No description provided for @uiFisOkunduKaydetmedenOnceTumAlanlari.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fiş okundu. Kaydetmeden önce tüm alanları kontrol et.'**
-  String get uiFisOkunduKaydetmedenOnceTumAlanlari;
-
-  /// No description provided for @uiText9.
-  ///
-  /// In tr, this message translates to:
-  /// **'• {p0}'**
-  String uiText9(String p0);
-
-  /// No description provided for @uiFistekiPlakaSeciliAracKaydetmedenOnce.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişteki plaka: {p0}. Seçili araç: {p1}. Kaydetmeden önce aracı kontrol et.'**
-  String uiFistekiPlakaSeciliAracKaydetmedenOnce(String p0, String p1);
 
   /// No description provided for @uiYakitTarihi.
   ///
@@ -1822,125 +1348,29 @@ abstract class AppLocalizations {
   /// **'İstasyon / şube'**
   String get uiIstasyonSube;
 
+  /// No description provided for @uiIstasyonOrnegi.
+  ///
+  /// In tr, this message translates to:
+  /// **'ör. Shell Bornova'**
+  String get uiIstasyonOrnegi;
+
+  /// No description provided for @uiAyniAdliBirdenFazlaIstasyon.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bu adla birden fazla istasyon var. Listeden birini seç ya da şubeyi de yaz (ör. Shell Bornova).'**
+  String get uiAyniAdliBirdenFazlaIstasyon;
+
   /// No description provided for @uiSonYakitAlimi.
   ///
   /// In tr, this message translates to:
   /// **'Son yakıt alımı: {p0}'**
   String uiSonYakitAlimi(String p0);
 
-  /// No description provided for @uiIstasyonOnerisiSecimSende.
-  ///
-  /// In tr, this message translates to:
-  /// **'Öneriler yalnızca yardımcıdır; doğru şubeyi sen seç.'**
-  String get uiIstasyonOnerisiSecimSende;
-
-  /// No description provided for @uiFisOkumaDogrulugu.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fiş okuma doğruluğu (bu telefon)'**
-  String get uiFisOkumaDogrulugu;
-
-  /// No description provided for @uiHenuzOnaylanmisFisYok.
-  ///
-  /// In tr, this message translates to:
-  /// **'Henüz taranıp onaylanmış fiş yok.'**
-  String get uiHenuzOnaylanmisFisYok;
-
   /// No description provided for @uiLitre.
   ///
   /// In tr, this message translates to:
   /// **'Litre'**
   String get uiLitre;
-
-  /// No description provided for @uiDogrulukSatiri.
-  ///
-  /// In tr, this message translates to:
-  /// **'Doğru %{p0} · emin okunan %{p1} · sessiz hata {p2}'**
-  String uiDogrulukSatiri(String p0, String p1, String p2);
-
-  /// No description provided for @uiDogrulukOzeti.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0} fiş · {p1} yüksek güvenli alan · sessiz hata üst sınırı %{p2}'**
-  String uiDogrulukOzeti(String p0, String p1, String p2);
-
-  /// No description provided for @uiDogrulukHedefKarsilaniyor.
-  ///
-  /// In tr, this message translates to:
-  /// **'%2 sessiz hata hedefi bu örneklemle karşılanıyor.'**
-  String get uiDogrulukHedefKarsilaniyor;
-
-  /// No description provided for @uiDogrulukIcinDahaFazlaFis.
-  ///
-  /// In tr, this message translates to:
-  /// **'%2 hedefini göstermek için daha fazla onaylı fiş gerekiyor (en az 150 yüksek güvenli alan).'**
-  String get uiDogrulukIcinDahaFazlaFis;
-
-  /// No description provided for @uiDogrulukNotu.
-  ///
-  /// In tr, this message translates to:
-  /// **'Kaydettiğin değerler doğru kabul edilir. Ölçüm yalnızca bu telefonda yapılır ve hiçbir yere gönderilmez.'**
-  String get uiDogrulukNotu;
-
-  /// No description provided for @uiOkumaSorununuBildir.
-  ///
-  /// In tr, this message translates to:
-  /// **'Okuma sorununu bildir'**
-  String get uiOkumaSorununuBildir;
-
-  /// No description provided for @uiOkumaRaporuAciklama.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yalnızca aşağıdaki metin paylaşılır. Fotoğraf, hesap bilgisi ve kaydettiğin değerler eklenmez; uzun numaralar ve plaka gizlenir.'**
-  String get uiOkumaRaporuAciklama;
-
-  /// No description provided for @uiPaylas.
-  ///
-  /// In tr, this message translates to:
-  /// **'Paylaş'**
-  String get uiPaylas;
-
-  /// No description provided for @uiIstasyonAdresiIstegeBagli.
-  ///
-  /// In tr, this message translates to:
-  /// **'İstasyon adresi (isteğe bağlı)'**
-  String get uiIstasyonAdresiIstegeBagli;
-
-  /// No description provided for @uiIstasyonKonumunuSec.
-  ///
-  /// In tr, this message translates to:
-  /// **'İstasyon konumunu seç'**
-  String get uiIstasyonKonumunuSec;
-
-  /// No description provided for @uiKonumSecildiDegistir.
-  ///
-  /// In tr, this message translates to:
-  /// **'Konum seçildi · değiştir'**
-  String get uiKonumSecildiDegistir;
-
-  /// No description provided for @uiKonumNoktasiEkle.
-  ///
-  /// In tr, this message translates to:
-  /// **'Konum noktası ekle'**
-  String get uiKonumNoktasiEkle;
-
-  /// No description provided for @uiNoktaYalnizcaSenOnaylarsanKaydedilir.
-  ///
-  /// In tr, this message translates to:
-  /// **'Nokta yalnızca sen onaylarsan kaydedilir.'**
-  String get uiNoktaYalnizcaSenOnaylarsanKaydedilir;
-
-  /// No description provided for @uiEnlem.
-  ///
-  /// In tr, this message translates to:
-  /// **'Enlem'**
-  String get uiEnlem;
-
-  /// No description provided for @uiBoylam.
-  ///
-  /// In tr, this message translates to:
-  /// **'Boylam'**
-  String get uiBoylam;
 
   /// No description provided for @uiKilometreIstegeBagli.
   ///
@@ -1965,18 +1395,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Not (isteğe bağlı)'**
   String get uiNotIstegeBagli;
-
-  /// No description provided for @uiOkunanBilgileriKontrolEttimVeOnayliyorum.
-  ///
-  /// In tr, this message translates to:
-  /// **'Okunan bilgileri kontrol ettim ve onaylıyorum.'**
-  String get uiOkunanBilgileriKontrolEttimVeOnayliyorum;
-
-  /// No description provided for @uiGarajFisFotografiniSunucusunaYuklemezFotograf.
-  ///
-  /// In tr, this message translates to:
-  /// **'Garaj fiş fotoğrafını sunucusuna yüklemez. Fotoğraf yalnızca bu telefonda saklanır.'**
-  String get uiGarajFisFotografiniSunucusunaYuklemezFotograf;
 
   /// No description provided for @uiBakimiDuzenle.
   ///
@@ -2236,90 +1654,6 @@ abstract class AppLocalizations {
   /// **'Sorun, çözüldü olarak işaretleyene kadar Özet ekranında görünür.'**
   String get uiSorunCozulduOlarakIsaretleyeneKadarOzet;
 
-  /// No description provided for @uiTelefonunKonumunuAcipTekrarDene.
-  ///
-  /// In tr, this message translates to:
-  /// **'Telefonun konumunu açıp tekrar dene.'**
-  String get uiTelefonunKonumunuAcipTekrarDene;
-
-  /// No description provided for @uiKonumIzniVerilmediHaritadanVeyaKoordinatla.
-  ///
-  /// In tr, this message translates to:
-  /// **'Konum izni verilmedi. Haritadan veya koordinatla seçim yapabilirsin.'**
-  String get uiKonumIzniVerilmediHaritadanVeyaKoordinatla;
-
-  /// No description provided for @uiAdresBulunamadiKoordinatGirebilirsin.
-  ///
-  /// In tr, this message translates to:
-  /// **'Adres bulunamadı. Koordinat girebilirsin.'**
-  String get uiAdresBulunamadiKoordinatGirebilirsin;
-
-  /// No description provided for @uiAdresBulunamadiHaritadanVeyaKoordinatlaSecim.
-  ///
-  /// In tr, this message translates to:
-  /// **'Adres bulunamadı. Haritadan veya koordinatla seçim yapabilirsin.'**
-  String get uiAdresBulunamadiHaritadanVeyaKoordinatlaSecim;
-
-  /// No description provided for @uiIstasyonKonumunuOnayla.
-  ///
-  /// In tr, this message translates to:
-  /// **'İstasyon konumunu onayla'**
-  String get uiIstasyonKonumunuOnayla;
-
-  /// No description provided for @uiYalnizcaSecipOnayladiginNoktaIstasyonaEklenir.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yalnızca seçip onayladığın nokta istasyona eklenir. Fişi başka bir yerde çektiysen şu anki konumunu kullanma.'**
-  String get uiYalnizcaSecipOnayladiginNoktaIstasyonaEklenir;
-
-  /// No description provided for @uiSuAnIstasyondayim.
-  ///
-  /// In tr, this message translates to:
-  /// **'Şu an istasyondayım'**
-  String get uiSuAnIstasyondayim;
-
-  /// No description provided for @uiIstasyonAdresi.
-  ///
-  /// In tr, this message translates to:
-  /// **'İstasyon adresi'**
-  String get uiIstasyonAdresi;
-
-  /// No description provided for @uiAdresiBul.
-  ///
-  /// In tr, this message translates to:
-  /// **'Adresi bul'**
-  String get uiAdresiBul;
-
-  /// No description provided for @uiHenuzBirNoktaSecilmedi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Henüz bir nokta seçilmedi.'**
-  String get uiHenuzBirNoktaSecilmedi;
-
-  /// No description provided for @uiText10.
-  ///
-  /// In tr, this message translates to:
-  /// **'{p0}, {p1}'**
-  String uiText10(String p0, String p1);
-
-  /// No description provided for @uiHaritaBaglantisiOlmadanKonumunuAlabilirVeya.
-  ///
-  /// In tr, this message translates to:
-  /// **'Harita bağlantısı olmadan konumunu alabilir veya koordinat girebilirsin.'**
-  String get uiHaritaBaglantisiOlmadanKonumunuAlabilirVeya;
-
-  /// No description provided for @uiGecerliBirKonumSec.
-  ///
-  /// In tr, this message translates to:
-  /// **'Geçerli bir konum seç.'**
-  String get uiGecerliBirKonumSec;
-
-  /// No description provided for @uiBuNoktayiOnayla.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bu noktayı onayla'**
-  String get uiBuNoktayiOnayla;
-
   /// No description provided for @uiDeleteRecordQuestion.
   ///
   /// In tr, this message translates to:
@@ -2338,59 +1672,11 @@ abstract class AppLocalizations {
   /// **'henüz yok'**
   String get uiNotYet;
 
-  /// No description provided for @uiRead.
-  ///
-  /// In tr, this message translates to:
-  /// **'Okundu'**
-  String get uiRead;
-
-  /// No description provided for @uiSuggestion.
-  ///
-  /// In tr, this message translates to:
-  /// **'Öneri'**
-  String get uiSuggestion;
-
-  /// No description provided for @uiCalculated.
-  ///
-  /// In tr, this message translates to:
-  /// **'Hesaplandı'**
-  String get uiCalculated;
-
-  /// No description provided for @uiNotFound.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bulunamadı'**
-  String get uiNotFound;
-
   /// No description provided for @uiManual.
   ///
   /// In tr, this message translates to:
   /// **'Manuel'**
   String get uiManual;
-
-  /// No description provided for @uiDocumentScanner.
-  ///
-  /// In tr, this message translates to:
-  /// **'Belge tarayıcı'**
-  String get uiDocumentScanner;
-
-  /// No description provided for @uiViewReceipt.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bu telefondaki fişi görüntüle'**
-  String get uiViewReceipt;
-
-  /// No description provided for @uiReceiptAbsent.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bu kayıt için bu telefonda fiş fotoğrafı yok.'**
-  String get uiReceiptAbsent;
-
-  /// No description provided for @uiReceiptPhoto.
-  ///
-  /// In tr, this message translates to:
-  /// **'Yakıt fişi'**
-  String get uiReceiptPhoto;
 
   /// No description provided for @uiText11.
   ///
@@ -2403,12 +1689,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Motor bilgisi eklenmedi'**
   String get uiMotorBilgisiEklenmedi;
-
-  /// No description provided for @uiText12.
-  ///
-  /// In tr, this message translates to:
-  /// **' · {p0}'**
-  String uiText12(String p0);
 
   /// No description provided for @uiKaydediliyor.
   ///
@@ -2445,12 +1725,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Kod doğrulanamadı. Tekrar deneyin.'**
   String get uiKodDogrulanamadiTekrarDeneyin;
-
-  /// No description provided for @uiAraciniTaniBakiminiVeHarcamalariniTakip.
-  ///
-  /// In tr, this message translates to:
-  /// **'Aracını tanı.\nBakımını ve harcamalarını takip et.'**
-  String get uiAraciniTaniBakiminiVeHarcamalariniTakip;
 
   /// No description provided for @uiEPostaniKontrolEt.
   ///
@@ -2524,41 +1798,11 @@ abstract class AppLocalizations {
   /// **'Geliştirme önizlemesi · Veriler yalnızca bu cihazda tutulur.'**
   String get uiGelistirmeOnizlemesiVerilerYalnizcaBuCihazda;
 
-  /// No description provided for @uiFisFotograflarinCihazindaKalir.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fiş fotoğrafların cihazında kalır.'**
-  String get uiFisFotograflarinCihazindaKalir;
-
   /// No description provided for @uiLicenses.
   ///
   /// In tr, this message translates to:
   /// **'Lisanslar'**
   String get uiLicenses;
-
-  /// No description provided for @uiFistekiPlakaBaskaAracaAit.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişteki plaka {p0}, garajındaki {p1} aracına ait. Seçili araç: {p2}.'**
-  String uiFistekiPlakaBaskaAracaAit(String p0, String p1, String p2);
-
-  /// No description provided for @uiBuAracaKaydet.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bu araca kaydet'**
-  String get uiBuAracaKaydet;
-
-  /// No description provided for @uiKayitBuAracaEklenecek.
-  ///
-  /// In tr, this message translates to:
-  /// **'Bu kayıt {p0} ({p1}) aracına eklenecek. Uygulamada seçili araç değişmez.'**
-  String uiKayitBuAracaEklenecek(String p0, String p1);
-
-  /// No description provided for @uiSeciliAracaKaydet.
-  ///
-  /// In tr, this message translates to:
-  /// **'Seçili araca kaydet'**
-  String get uiSeciliAracaKaydet;
 
   /// No description provided for @uiPlakaEtiketi.
   ///
@@ -2806,11 +2050,17 @@ abstract class AppLocalizations {
   /// **'Bakım, muayene ve sigorta tarihlerini zamanında hatırlatır.'**
   String get uiGirisFaydaHatirlatma;
 
-  /// No description provided for @uiGirisFaydaFis.
+  /// No description provided for @uiGirisFaydaDefter.
   ///
   /// In tr, this message translates to:
-  /// **'Fişi okutur; yakıtı ve masrafı kendisi ayırır.'**
-  String get uiGirisFaydaFis;
+  /// **'Yakıtı, bakımı ve masrafı tek defterde tutar.'**
+  String get uiGirisFaydaDefter;
+
+  /// No description provided for @uiGirisFaydaCevrimdisi.
+  ///
+  /// In tr, this message translates to:
+  /// **'İnternet yokken de kaydeder, bağlanınca gönderir.'**
+  String get uiGirisFaydaCevrimdisi;
 
   /// No description provided for @uiHenuzGirilmedi.
   ///
@@ -2848,12 +2098,6 @@ abstract class AppLocalizations {
   /// **'{p0} ile {p1} arasında olmalı'**
   String uiDegerAraligi(String p0, String p1);
 
-  /// No description provided for @uiGecerliBirKilometreGirin.
-  ///
-  /// In tr, this message translates to:
-  /// **'Geçerli bir kilometre girin'**
-  String get uiGecerliBirKilometreGirin;
-
   /// No description provided for @uiKayitSunucudaKabulEdilmedi.
   ///
   /// In tr, this message translates to:
@@ -2865,30 +2109,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Kayıt bu cihazdan gönderilemedi'**
   String get uiKayitGonderilemedi;
-
-  /// No description provided for @uiKonumAlinamadi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Konum alınamadı. Açık bir alanda tekrar dene ya da haritadan seç.'**
-  String get uiKonumAlinamadi;
-
-  /// No description provided for @uiFistenBilgiOkunamadi.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişten bilgi okunamadı. Alanları elle doldur ya da fişi yeniden çek.'**
-  String get uiFistenBilgiOkunamadi;
-
-  /// No description provided for @uiFisiKirp.
-  ///
-  /// In tr, this message translates to:
-  /// **'Fişi kırp'**
-  String get uiFisiKirp;
-
-  /// No description provided for @uiTamam.
-  ///
-  /// In tr, this message translates to:
-  /// **'Tamam'**
-  String get uiTamam;
 
   /// No description provided for @uiBekleyenDegisiklikGosteriliyor.
   ///

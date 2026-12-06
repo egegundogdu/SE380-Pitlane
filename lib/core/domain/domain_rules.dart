@@ -229,8 +229,6 @@ class RecentStation {
   final DateTime lastVisit;
   final int visitCount;
   final int lastUnitPriceKurus;
-
-  bool get hasLocation => station.latitude != null && station.longitude != null;
 }
 
 class KmConflict {
@@ -339,25 +337,12 @@ abstract final class DomainRules {
     return null;
   }
 
-  /// Maps legacy/receipt spellings onto [fuelEntryTypes] codes.
+  /// Maps legacy and server spellings onto [fuelEntryTypes] codes.
   static String canonicalFuelType(String value) => switch (value) {
     'motorin' || 'diesel' => 'dizel',
     'petrol' => 'benzin',
     _ => value,
   };
-
-  /// Plates compare as printed on receipts: case, spaces and hyphens ignored.
-  static String plateKey(String plate) =>
-      plate.replaceAll(RegExp(r'[^0-9A-Za-z]'), '').toUpperCase();
-
-  /// The garage vehicle a receipt plate belongs to, only if exactly one
-  /// matches. It is a suggestion; the selected vehicle never changes by itself.
-  static Vehicle? vehicleForPlate(Iterable<Vehicle> vehicles, String plate) {
-    final key = plateKey(plate);
-    if (key.isEmpty) return null;
-    final matches = vehicles.where((v) => plateKey(v.plate) == key).toList();
-    return matches.length == 1 ? matches.single : null;
-  }
 
   static const categoryLabels = <String, String>{
     'fuel': 'Yakıt',
@@ -659,6 +644,29 @@ abstract final class DomainRules {
         ),
     ]);
   }
+
+  /// The account's stations called [name]. Names compare without leading,
+  /// trailing or repeated spaces and without Turkish case or letter
+  /// differences, so "shell  karsıyaka" names "Shell Karşıyaka". More than
+  /// one result means branches share the name: the user picks, never the app.
+  static List<Station> stationsNamed(Iterable<Station> stations, String name) {
+    final key = _nameKey(name);
+    if (key.isEmpty) return const [];
+    return List.unmodifiable(stations.where((s) => _nameKey(s.name) == key));
+  }
+
+  static String _nameKey(String value) => value
+      .trim()
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .replaceAll('ı', 'I')
+      .replaceAll('i', 'I')
+      .toUpperCase()
+      .replaceAll('İ', 'I')
+      .replaceAll('Ş', 'S')
+      .replaceAll('Ğ', 'G')
+      .replaceAll('Ü', 'U')
+      .replaceAll('Ö', 'O')
+      .replaceAll('Ç', 'C');
 
   static List<RecentStation> recentStations({
     required Iterable<FuelEntry> fuel,

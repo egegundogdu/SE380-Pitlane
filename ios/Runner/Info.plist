@@ -2,10 +2,7 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>GarajDartDefines</key><string>$(DART_DEFINES)</string>
-    <key>NSCameraUsageDescription</key><string>Yakıt fişini fotoğraflayıp cihazında okumak için kamera kullanılır.</string>
-    <key>NSPhotoLibraryUsageDescription</key><string>Fiş veya araç fotoğrafını seçmek için fotoğraf erişimi gerekir.</string>
-    <key>NSLocationWhenInUseUsageDescription</key><string>Onayladığın yakıt istasyonunu haritada işaretlemek için konum kullanılır.</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Araç fotoğrafını seçmek için fotoğraf erişimi gerekir.</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>

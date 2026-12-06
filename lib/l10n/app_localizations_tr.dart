@@ -34,12 +34,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get addVehicle => 'Araç ekle';
 
   @override
-  String get scanReceipt => 'Fiş tara';
-
-  @override
-  String get receiptPrivacy => 'Garaj fiş fotoğrafını sunucusuna yüklemez.';
-
-  @override
   String get offline => 'Çevrimdışı';
 
   @override
@@ -74,11 +68,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiBilgiYok => 'Bilgi yok';
 
   @override
-  String uiText(String p0, String p1, String p2) {
-    return '$p0 $p1 $p2';
-  }
-
-  @override
   String uiToplamHarcama(String p0, String p1) {
     return 'Toplam harcama $p0. $p1';
   }
@@ -98,10 +87,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get uiAracinlaIlgiliHerSeyBirYerde =>
       'Aracınla ilgili her şey bir yerde.';
-
-  @override
-  String get uiFotograftanYakitBilgileriniOku =>
-      'Fotoğraftan yakıt bilgilerini oku';
 
   @override
   String get uiYakitEkle => 'Yakıt ekle';
@@ -133,48 +118,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiYakitTuru => 'Yakıt türü';
 
   @override
-  String get uiBirimFiyat => 'Birim fiyat';
-
-  @override
-  String get uiIstasyon => 'İstasyon';
-
-  @override
-  String get uiYakitFisiniTara => 'Yakıt fişini tara';
-
-  @override
-  String get uiBirFotografTumDetaylar => 'BİR FOTOĞRAF. TÜM DETAYLAR.';
-
-  @override
-  String get uiFisiniKaydaDonustur => 'Fişini kayda dönüştür.';
-
-  @override
-  String get uiFisiDuzBirZemineKoyTarih =>
-      'Fişi düz bir zemine koy. Tarih, litre ve tutarın kadrajda olduğundan emin ol.';
-
-  @override
-  String get uiFisTelefondaOkunuyor => 'Fiş telefonda okunuyor…';
-
-  @override
-  String get uiYakitFisiniCerceveyeAl => 'Yakıt fişini çerçeveye al';
-
-  @override
-  String get uiKameraKirpKontrolEtKaydet =>
-      'Kamera → kırp → kontrol et → kaydet';
-
-  @override
-  String get uiFotografCek => 'Fotoğraf çek';
-
-  @override
-  String get uiGaleridenSec => 'Galeriden seç';
-
-  @override
-  String get uiFissizElleYakitEkle => 'Fişsiz, elle yakıt ekle';
-
-  @override
-  String get uiGarajFisFotografiniSunucusunaYuklemezOkuma =>
-      'Garaj fiş fotoğrafını sunucusuna yüklemez. Okuma tamamen telefonda yapılır.';
-
-  @override
   String uiText2(String p0, String p1) {
     return '$p0 $p1';
   }
@@ -198,15 +141,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiGarajinaHosGeldin => 'Garajına hoş geldin.';
 
   @override
-  String get uiGaraj => 'GARAJ';
-
-  @override
-  String get uiHerSeyYolundaMi => 'Her şey yolunda mı?';
-
-  @override
-  String get uiYolaHazirOl => 'YOLA HAZIR OL';
-
-  @override
   String get uiTumUyarilar => 'Tüm uyarılar';
 
   @override
@@ -223,15 +157,6 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get uiBakimPlani => 'BAKIM PLANI';
-
-  @override
-  String get uiBakimZamaniGecti => 'BAKIM ZAMANI GEÇTİ';
-
-  @override
-  String get uiSonrakiBakima => 'SONRAKİ BAKIMA';
-
-  @override
   String get uiSonBakiminiEkleyerekTakibeBasla =>
       'Son bakımını ekleyerek takibe başla.';
 
@@ -239,44 +164,15 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiSonBakimiEkle => 'Son bakımı ekle';
 
   @override
-  String uiBakimDurumu(String p0) {
-    return 'Bakım durumu: $p0';
-  }
-
-  @override
-  String get uiGuncelKm => 'GÜNCEL KM';
-
-  @override
   String uiBeyan(String p0) {
     return '$p0 · beyan';
   }
 
   @override
-  String get uiSonBakim => 'SON BAKIM';
-
-  @override
-  String get uiKilometreBilinmiyor => 'Kilometre bilinmiyor';
-
-  @override
-  String get uiSonrakiBakim => 'SONRAKİ BAKIM';
-
-  @override
-  String get uiTakvimTakibi => 'Takvim takibi';
-
-  @override
-  String get uiUyarilarVeEksikler => 'Uyarılar ve eksikler';
-
-  @override
   String get uiTumu => 'Tümü';
 
   @override
-  String get uiSuAnAcikBirUyarinYok => 'Şu an açık bir uyarın yok.';
-
-  @override
   String get uiSonYakitDuraklarin => 'Son yakıt durakların';
-
-  @override
-  String get uiHaritayiAc => 'Haritayı aç';
 
   @override
   String get uiIlkDuraginiKaydet => 'İlk durağını kaydet.';
@@ -284,10 +180,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get uiYakitAldiginSon5FarkliIstasyon =>
       'Yakıt aldığın son 5 farklı istasyon burada görünecek.';
-
-  @override
-  String get uiFislerinBuTelefondaKayitlarinGuvende =>
-      'Fişlerin bu telefonda. Kayıtların güvende.';
 
   @override
   String get uiNormal => 'Normal';
@@ -299,12 +191,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiGecikti => 'Gecikti';
 
   @override
-  String get uiHerBakiminBirKaydi => 'Her bakımın bir kaydı.';
-
-  @override
-  String get uiBakimGecmisi => 'BAKIM GEÇMİŞİ';
-
-  @override
   String get uiBakimGecmisinBuradaBasliyor => 'Bakım geçmişin burada başlıyor.';
 
   @override
@@ -314,12 +200,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get uiDuzenlemekIcinBirBakimKaydinaDokun =>
       'Düzenlemek için bir bakım kaydına dokun.';
-
-  @override
-  String get uiYolunSanaMaliyeti => 'Yolun sana maliyeti.';
-
-  @override
-  String get uiMasraflar => 'MASRAFLAR';
 
   @override
   String get uiHafta => 'Hafta';
@@ -401,12 +281,6 @@ class AppLocalizationsTr extends AppLocalizations {
       'Dönem veya filtreyi değiştirerek tekrar bakabilirsin.';
 
   @override
-  String get uiSanaAitBirGaraj => 'Sana ait bir garaj.';
-
-  @override
-  String get uiAracim => 'ARACIM';
-
-  @override
   String get uiAyarlar => 'Ayarlar';
 
   @override
@@ -430,9 +304,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiMotorDurumu => 'Motor durumu';
 
   @override
-  String get uiMotorDurumunuGuncelle => 'Motor durumunu güncelle';
-
-  @override
   String get uiKontrolGerekli => 'Kontrol gerekli';
 
   @override
@@ -442,9 +313,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get uiYakitSeviyesi => 'Yakıt seviyesi';
-
-  @override
-  String get uiYakitSeviyesiniGuncelle => 'Yakıt seviyesini güncelle';
 
   @override
   String uiGostergePanelindekiAnaYakitBeyan(String p0) {
@@ -468,36 +336,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get uiKilometreKayitlariVeDuzeltme =>
       'Kilometre kayıtları ve düzeltme';
-
-  @override
-  String get uiEkspertizRaporlari => 'Ekspertiz raporları';
-
-  @override
-  String get uiYukle => 'Yükle';
-
-  @override
-  String get uiRaporunuGuvenleSakla => 'Raporunu güvenle sakla.';
-
-  @override
-  String get uiGuncelEkspertizRaporunuPdfVeyaFotograf =>
-      'Güncel ekspertiz raporunu PDF veya fotoğraf olarak ekle.';
-
-  @override
-  String get uiRaporYukle => 'Rapor yükle';
-
-  @override
-  String get uiEkspertizRaporu => 'Ekspertiz raporu';
-
-  @override
-  String uiText7(String p0, String p1) {
-    return '$p0$p1';
-  }
-
-  @override
-  String get uiRaporuSil => 'Raporu sil';
-
-  @override
-  String get uiRaporSilinsinMi => 'Rapor silinsin mi?';
 
   @override
   String get uiBaskaBirAracEkle => 'Başka bir araç ekle';
@@ -547,25 +385,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String uiL3(String p0, String p1) {
     return '$p0 · $p1 / L';
   }
-
-  @override
-  String get uiIstasyonlarinaKonumEkle => 'İstasyonlarına konum ekle';
-
-  @override
-  String uiIstasyonunKonumuKayitli(String p0) {
-    return '$p0 istasyonun konumu kayıtlı';
-  }
-
-  @override
-  String get uiYolTarifiIcinAsagidanBirIstasyon =>
-      'Yol tarifi için aşağıdan bir istasyon seç.';
-
-  @override
-  String get uiBuIstasyondaKonumYokYakitKaydini =>
-      'Bu istasyonda konum yok. Yakıt kaydını düzenleyerek ekleyebilirsin.';
-
-  @override
-  String get uiHaritaUygulamasiAcilamadi => 'Harita uygulaması açılamadı.';
 
   @override
   String get uiKilometreKayitlari => 'Kilometre kayıtları';
@@ -619,9 +438,6 @@ class AppLocalizationsTr extends AppLocalizations {
       'Bağlantı kurulduğunda otomatik gönderilir.';
 
   @override
-  String get uiTercihler => 'Tercihler';
-
-  @override
   String get uiDil => 'Dil';
 
   @override
@@ -640,16 +456,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String uiKmGun(String p0, String p1) {
     return '$p0 km / $p1 gün';
   }
-
-  @override
-  String get uiYerelFisArsivi => 'Yerel fiş arşivi';
-
-  @override
-  String get uiFislerinYalnizcaBuTelefonda => 'Fişlerin yalnızca bu telefonda.';
-
-  @override
-  String get uiTelefonDegisirseVeyaUygulamaSilinirseFis =>
-      'Telefon değişirse veya uygulama silinirse fiş fotoğrafları geri gelmez. Onaylanmış yakıt ve masraf kayıtların buluttan geri gelir.';
 
   @override
   String get uiCikisYapilsinMi => 'Çıkış yapılsın mı?';
@@ -692,52 +498,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get uiGecerliEsiklerGirin => 'Geçerli eşikler girin.';
-
-  @override
-  String get uiEkspertizRaporuEkle => 'Ekspertiz raporu ekle';
-
-  @override
-  String get uiPdfJpegVeyaPngEnFazla => 'PDF, JPEG veya PNG · en fazla 20 MB';
-
-  @override
-  String get uiEkspertizFirmasiIstegeBagli =>
-      'Ekspertiz firması (isteğe bağlı)';
-
-  @override
-  String get uiRaporKilometresiIstegeBagli =>
-      'Rapor kilometresi (isteğe bağlı)';
-
-  @override
-  String get uiDosyayiSec => 'Dosyayı seç';
-
-  @override
-  String get uiArsivBilgisiYukleniyor => 'Arşiv bilgisi yükleniyor…';
-
-  @override
-  String uiFisFotografi(String p0) {
-    return '$p0 fiş fotoğrafı';
-  }
-
-  @override
-  String uiKb(String p0) {
-    return '$p0 KB';
-  }
-
-  @override
-  String uiMb(String p0) {
-    return '$p0 MB';
-  }
-
-  @override
-  String get uiYerelFisFotograflariniTemizle =>
-      'Yerel fiş fotoğraflarını temizle';
-
-  @override
-  String get uiFisFotograflariSilinsinMi => 'Fiş fotoğrafları silinsin mi?';
-
-  @override
-  String get uiBuTelefondakiFisGoruntuleriVeOkuma =>
-      'Bu telefondaki fiş görüntüleri ve okuma dökümleri silinir. Yakıt ve masraf kayıtların korunur.';
 
   @override
   String get uiBuKayitBaskaBirCihazdaDegismis =>
@@ -840,22 +600,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiGecerliBirSayiGirin => 'Geçerli bir sayı girin';
 
   @override
-  String uiText8(String p0, String p1) {
-    return '$p0: $p1';
-  }
-
-  @override
   String get uiGarajinaAracEkle => 'Garajına araç ekle';
 
   @override
   String get uiAracBilgileri => 'Araç bilgileri';
-
-  @override
-  String get uiHerYolculugunBirBaslangiciVar =>
-      'HER YOLCULUĞUN BİR BAŞLANGICI VAR';
-
-  @override
-  String get uiAraciniTaniyalim => 'Aracını tanıyalım.';
 
   @override
   String get uiBilgilerinDahaSonraHerZamanDuzenlenebilir =>
@@ -921,10 +669,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiYakitKaydiniDuzenle => 'Yakıt kaydını düzenle';
 
   @override
-  String get uiFistenOkunanAlanlariKontrolEdipOnaylayin =>
-      'Fişten okunan alanları kontrol edip onaylayın.';
-
-  @override
   String get uiTutarVeLitreSifirdanBuyukOlmali =>
       'Tutar ve litre sıfırdan büyük olmalı.';
 
@@ -943,24 +687,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get uiYineDeKaydet => 'Yine de kaydet';
-
-  @override
-  String get uiIstasyonIcinGecerliBirKonumNoktasi =>
-      'İstasyon için geçerli bir konum noktası seçin.';
-
-  @override
-  String get uiFisOkunduKaydetmedenOnceTumAlanlari =>
-      'Fiş okundu. Kaydetmeden önce tüm alanları kontrol et.';
-
-  @override
-  String uiText9(String p0) {
-    return '• $p0';
-  }
-
-  @override
-  String uiFistekiPlakaSeciliAracKaydetmedenOnce(String p0, String p1) {
-    return 'Fişteki plaka: $p0. Seçili araç: $p1. Kaydetmeden önce aracı kontrol et.';
-  }
 
   @override
   String get uiYakitTarihi => 'Yakıt tarihi';
@@ -988,76 +714,19 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiIstasyonSube => 'İstasyon / şube';
 
   @override
+  String get uiIstasyonOrnegi => 'ör. Shell Bornova';
+
+  @override
+  String get uiAyniAdliBirdenFazlaIstasyon =>
+      'Bu adla birden fazla istasyon var. Listeden birini seç ya da şubeyi de yaz (ör. Shell Bornova).';
+
+  @override
   String uiSonYakitAlimi(String p0) {
     return 'Son yakıt alımı: $p0';
   }
 
   @override
-  String get uiIstasyonOnerisiSecimSende =>
-      'Öneriler yalnızca yardımcıdır; doğru şubeyi sen seç.';
-
-  @override
-  String get uiFisOkumaDogrulugu => 'Fiş okuma doğruluğu (bu telefon)';
-
-  @override
-  String get uiHenuzOnaylanmisFisYok => 'Henüz taranıp onaylanmış fiş yok.';
-
-  @override
   String get uiLitre => 'Litre';
-
-  @override
-  String uiDogrulukSatiri(String p0, String p1, String p2) {
-    return 'Doğru %$p0 · emin okunan %$p1 · sessiz hata $p2';
-  }
-
-  @override
-  String uiDogrulukOzeti(String p0, String p1, String p2) {
-    return '$p0 fiş · $p1 yüksek güvenli alan · sessiz hata üst sınırı %$p2';
-  }
-
-  @override
-  String get uiDogrulukHedefKarsilaniyor =>
-      '%2 sessiz hata hedefi bu örneklemle karşılanıyor.';
-
-  @override
-  String get uiDogrulukIcinDahaFazlaFis =>
-      '%2 hedefini göstermek için daha fazla onaylı fiş gerekiyor (en az 150 yüksek güvenli alan).';
-
-  @override
-  String get uiDogrulukNotu =>
-      'Kaydettiğin değerler doğru kabul edilir. Ölçüm yalnızca bu telefonda yapılır ve hiçbir yere gönderilmez.';
-
-  @override
-  String get uiOkumaSorununuBildir => 'Okuma sorununu bildir';
-
-  @override
-  String get uiOkumaRaporuAciklama =>
-      'Yalnızca aşağıdaki metin paylaşılır. Fotoğraf, hesap bilgisi ve kaydettiğin değerler eklenmez; uzun numaralar ve plaka gizlenir.';
-
-  @override
-  String get uiPaylas => 'Paylaş';
-
-  @override
-  String get uiIstasyonAdresiIstegeBagli => 'İstasyon adresi (isteğe bağlı)';
-
-  @override
-  String get uiIstasyonKonumunuSec => 'İstasyon konumunu seç';
-
-  @override
-  String get uiKonumSecildiDegistir => 'Konum seçildi · değiştir';
-
-  @override
-  String get uiKonumNoktasiEkle => 'Konum noktası ekle';
-
-  @override
-  String get uiNoktaYalnizcaSenOnaylarsanKaydedilir =>
-      'Nokta yalnızca sen onaylarsan kaydedilir.';
-
-  @override
-  String get uiEnlem => 'Enlem';
-
-  @override
-  String get uiBoylam => 'Boylam';
 
   @override
   String get uiKilometreIstegeBagli => 'Kilometre (isteğe bağlı)';
@@ -1071,14 +740,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get uiNotIstegeBagli => 'Not (isteğe bağlı)';
-
-  @override
-  String get uiOkunanBilgileriKontrolEttimVeOnayliyorum =>
-      'Okunan bilgileri kontrol ettim ve onaylıyorum.';
-
-  @override
-  String get uiGarajFisFotografiniSunucusunaYuklemezFotograf =>
-      'Garaj fiş fotoğrafını sunucusuna yüklemez. Fotoğraf yalnızca bu telefonda saklanır.';
 
   @override
   String get uiBakimiDuzenle => 'Bakımı düzenle';
@@ -1216,56 +877,6 @@ class AppLocalizationsTr extends AppLocalizations {
       'Sorun, çözüldü olarak işaretleyene kadar Özet ekranında görünür.';
 
   @override
-  String get uiTelefonunKonumunuAcipTekrarDene =>
-      'Telefonun konumunu açıp tekrar dene.';
-
-  @override
-  String get uiKonumIzniVerilmediHaritadanVeyaKoordinatla =>
-      'Konum izni verilmedi. Haritadan veya koordinatla seçim yapabilirsin.';
-
-  @override
-  String get uiAdresBulunamadiKoordinatGirebilirsin =>
-      'Adres bulunamadı. Koordinat girebilirsin.';
-
-  @override
-  String get uiAdresBulunamadiHaritadanVeyaKoordinatlaSecim =>
-      'Adres bulunamadı. Haritadan veya koordinatla seçim yapabilirsin.';
-
-  @override
-  String get uiIstasyonKonumunuOnayla => 'İstasyon konumunu onayla';
-
-  @override
-  String get uiYalnizcaSecipOnayladiginNoktaIstasyonaEklenir =>
-      'Yalnızca seçip onayladığın nokta istasyona eklenir. Fişi başka bir yerde çektiysen şu anki konumunu kullanma.';
-
-  @override
-  String get uiSuAnIstasyondayim => 'Şu an istasyondayım';
-
-  @override
-  String get uiIstasyonAdresi => 'İstasyon adresi';
-
-  @override
-  String get uiAdresiBul => 'Adresi bul';
-
-  @override
-  String get uiHenuzBirNoktaSecilmedi => 'Henüz bir nokta seçilmedi.';
-
-  @override
-  String uiText10(String p0, String p1) {
-    return '$p0, $p1';
-  }
-
-  @override
-  String get uiHaritaBaglantisiOlmadanKonumunuAlabilirVeya =>
-      'Harita bağlantısı olmadan konumunu alabilir veya koordinat girebilirsin.';
-
-  @override
-  String get uiGecerliBirKonumSec => 'Geçerli bir konum seç.';
-
-  @override
-  String get uiBuNoktayiOnayla => 'Bu noktayı onayla';
-
-  @override
   String get uiDeleteRecordQuestion => 'Kaydı sil?';
 
   @override
@@ -1275,42 +886,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get uiNotYet => 'henüz yok';
 
   @override
-  String get uiRead => 'Okundu';
-
-  @override
-  String get uiSuggestion => 'Öneri';
-
-  @override
-  String get uiCalculated => 'Hesaplandı';
-
-  @override
-  String get uiNotFound => 'Bulunamadı';
-
-  @override
   String get uiManual => 'Manuel';
-
-  @override
-  String get uiDocumentScanner => 'Belge tarayıcı';
-
-  @override
-  String get uiViewReceipt => 'Bu telefondaki fişi görüntüle';
-
-  @override
-  String get uiReceiptAbsent => 'Bu kayıt için bu telefonda fiş fotoğrafı yok.';
-
-  @override
-  String get uiReceiptPhoto => 'Yakıt fişi';
 
   @override
   String get uiText11 => '—';
 
   @override
   String get uiMotorBilgisiEklenmedi => 'Motor bilgisi eklenmedi';
-
-  @override
-  String uiText12(String p0) {
-    return ' · $p0';
-  }
 
   @override
   String get uiKaydediliyor => 'Kaydediliyor…';
@@ -1332,10 +914,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get uiKodDogrulanamadiTekrarDeneyin =>
       'Kod doğrulanamadı. Tekrar deneyin.';
-
-  @override
-  String get uiAraciniTaniBakiminiVeHarcamalariniTakip =>
-      'Aracını tanı.\nBakımını ve harcamalarını takip et.';
 
   @override
   String get uiEPostaniKontrolEt => 'E-postanı kontrol et';
@@ -1377,27 +955,7 @@ class AppLocalizationsTr extends AppLocalizations {
       'Geliştirme önizlemesi · Veriler yalnızca bu cihazda tutulur.';
 
   @override
-  String get uiFisFotograflarinCihazindaKalir =>
-      'Fiş fotoğrafların cihazında kalır.';
-
-  @override
   String get uiLicenses => 'Lisanslar';
-
-  @override
-  String uiFistekiPlakaBaskaAracaAit(String p0, String p1, String p2) {
-    return 'Fişteki plaka $p0, garajındaki $p1 aracına ait. Seçili araç: $p2.';
-  }
-
-  @override
-  String get uiBuAracaKaydet => 'Bu araca kaydet';
-
-  @override
-  String uiKayitBuAracaEklenecek(String p0, String p1) {
-    return 'Bu kayıt $p0 ($p1) aracına eklenecek. Uygulamada seçili araç değişmez.';
-  }
-
-  @override
-  String get uiSeciliAracaKaydet => 'Seçili araca kaydet';
 
   @override
   String uiPlakaEtiketi(String p0) {
@@ -1546,8 +1104,12 @@ class AppLocalizationsTr extends AppLocalizations {
       'Bakım, muayene ve sigorta tarihlerini zamanında hatırlatır.';
 
   @override
-  String get uiGirisFaydaFis =>
-      'Fişi okutur; yakıtı ve masrafı kendisi ayırır.';
+  String get uiGirisFaydaDefter =>
+      'Yakıtı, bakımı ve masrafı tek defterde tutar.';
+
+  @override
+  String get uiGirisFaydaCevrimdisi =>
+      'İnternet yokken de kaydeder, bağlanınca gönderir.';
 
   @override
   String get uiHenuzGirilmedi => 'Henüz girilmedi · dokunarak ekle';
@@ -1573,27 +1135,10 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get uiGecerliBirKilometreGirin => 'Geçerli bir kilometre girin';
-
-  @override
   String get uiKayitSunucudaKabulEdilmedi => 'Kayıt sunucuda kabul edilmedi';
 
   @override
   String get uiKayitGonderilemedi => 'Kayıt bu cihazdan gönderilemedi';
-
-  @override
-  String get uiKonumAlinamadi =>
-      'Konum alınamadı. Açık bir alanda tekrar dene ya da haritadan seç.';
-
-  @override
-  String get uiFistenBilgiOkunamadi =>
-      'Fişten bilgi okunamadı. Alanları elle doldur ya da fişi yeniden çek.';
-
-  @override
-  String get uiFisiKirp => 'Fişi kırp';
-
-  @override
-  String get uiTamam => 'Tamam';
 
   @override
   String get uiBekleyenDegisiklikGosteriliyor =>

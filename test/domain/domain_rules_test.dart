@@ -411,7 +411,6 @@ void main() {
         's3',
       ]);
       expect(result.first.visitCount, 2);
-      expect(result.first.hasLocation, isFalse);
     },
   );
 
@@ -451,17 +450,6 @@ void main() {
       expect(declared.engineStatus, 'normal');
     },
   );
-
-  test('receipt plates match one garage vehicle regardless of spacing', () {
-    final other = vehicle.copyWith(id: 'other', plate: '35 GJ 019');
-    expect(DomainRules.plateKey(' 35-gj 019 '), '35GJ019');
-    expect(DomainRules.vehicleForPlate([vehicle, other], '35GJ019'), other);
-    expect(DomainRules.vehicleForPlate([vehicle, other], '06 XYZ 1'), isNull);
-    expect(DomainRules.vehicleForPlate([vehicle, other], ''), isNull);
-    // Two profiles with one plate are ambiguous; nothing is suggested.
-    final copy = other.copyWith(id: 'copy');
-    expect(DomainRules.vehicleForPlate([other, copy], '35 GJ 019'), isNull);
-  });
 
   test('document countdowns count Istanbul calendar days, not hours', () {
     // 14:00 in Istanbul on 24 October 2026.
