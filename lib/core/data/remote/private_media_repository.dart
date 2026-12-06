@@ -8,7 +8,6 @@ final privateMediaProvider = Provider<PrivateMediaRepository>(
 );
 
 /// Only appraisal documents and vehicle photos may enter cloud Storage.
-/// Receipt images and OCR archives have no path through this repository.
 class PrivateMediaRepository {
   PrivateMediaRepository(this.client);
   final SupabaseClient client;

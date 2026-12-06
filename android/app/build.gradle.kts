@@ -1,38 +1,9 @@
-import java.util.Base64
 import java.util.Properties
 
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
-}
-
-// Flutter passes --dart-define values to Gradle as comma-separated Base64 pairs.
-// Keep the same key source usable by both Dart's feature flag and native Maps.
-val garajDartDefines = (project.findProperty("dart-defines") as? String)
-    .orEmpty()
-    .split(',')
-    .filter { it.isNotBlank() }
-    .mapNotNull { encoded ->
-        runCatching {
-            String(Base64.getDecoder().decode(encoded), Charsets.UTF_8)
-                .split('=', limit = 2)
-                .takeIf { it.size == 2 }
-                ?.let { it[0] to it[1] }
-        }.getOrNull()
-    }
-    .toMap()
-
-val garajMapsApiKey = (project.findProperty("MAPS_API_KEY") as? String)
-    ?.takeIf { it.isNotBlank() }
-    ?: System.getenv("GOOGLE_MAPS_API_KEY_ANDROID")?.takeIf { it.isNotBlank() }
-    ?: System.getenv("GOOGLE_MAPS_API_KEY")?.takeIf { it.isNotBlank() }
-    ?: garajDartDefines["GOOGLE_MAPS_API_KEY_ANDROID"]
-    ?: garajDartDefines["GOOGLE_MAPS_API_KEY"]
-    ?: ""
-
-if (garajDartDefines["MAPS_ENABLED"] == "true" && garajMapsApiKey.isBlank()) {
-    throw GradleException("MAPS_ENABLED=true requires GOOGLE_MAPS_API_KEY_ANDROID or GOOGLE_MAPS_API_KEY.")
 }
 
 // Release signing comes from android/key.properties (never committed; see
@@ -58,7 +29,6 @@ android {
     }
 
     defaultConfig {
-        manifestPlaceholders["MAPS_API_KEY"] = garajMapsApiKey
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.garaj.app.garaj"
         // You can update the following values to match your application needs.
@@ -88,12 +58,6 @@ android {
         release {
             signingConfig = signingConfigs.getByName(
                 if (garajReleaseKey.isEmpty) "debug" else "release",
-            )
-            // Flutter enables R8 for release; these keep it from failing on
-            // the OCR plugin's optional, deliberately absent language models.
-            proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro",
             )
         }
     }
