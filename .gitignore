@@ -60,4 +60,3 @@ key.properties
 .fvm/
 supabase/.temp/
 supabase/.branches/
-test/fixtures/receipts/private/

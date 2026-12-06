@@ -9,8 +9,6 @@ Future<String> savePrivateAttachment(
   String name,
   Uint8List bytes,
 ) => platform.saveAttachment(userId, name, bytes);
-Future<void> openPrivateAttachment(String path) =>
-    platform.openAttachment(path);
 Future<void> clearPrivateAccount(String userId) =>
     platform.clearAccount(userId);
 Future<Uint8List?> readPrivateAttachment(String path) =>

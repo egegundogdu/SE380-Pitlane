@@ -18,13 +18,6 @@ Future<String> saveAttachment(
   return file.path;
 }
 
-Future<void> openAttachment(String path) async {
-  final file = await _locate(path);
-  await deviceStorageChannel.invokeMethod<void>('openDocument', {
-    'path': file?.path ?? path,
-  });
-}
-
 Future<void> clearAccount(String userId) => removeAccountFiles(userId);
 Future<Uint8List?> readAttachment(String path) async {
   final file = await _locate(path);

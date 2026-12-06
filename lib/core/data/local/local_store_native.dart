@@ -64,10 +64,9 @@ Future<LocalStore> openStore(String userId) async =>
     openStoreAt(await privateAccountDirectory(userId));
 
 LocalStore openStoreAt(Directory dir) {
-  // The garage controller keeps one connection open while the receipt archive
-  // opens short-lived ones to the same account file. No stream queries are
-  // used, so separate instances are safe once a concurrent write waits for
-  // the lock instead of failing with SQLITE_BUSY.
+  // More than one connection may open the same account file. No stream
+  // queries are used, so separate instances are safe once a concurrent write
+  // waits for the lock instead of failing with SQLITE_BUSY.
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
   return _SqliteLocalStore(
     _Database(
